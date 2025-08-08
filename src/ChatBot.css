@@ -1,0 +1,29 @@
+/* ChatBot.css */
+.chatbot-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Override chatbot dimensions */
+.rcb-chat-container {
+    width: 500px !important;
+    height: 700px !important;
+    max-width: 90vw !important;
+    max-height: 90vh !important;
+}
+
+/* Ensure chat body takes full height */
+.rcb-chat-body {
+    height: calc(100% - 120px) !important; /* Adjust based on header/input height */
+}
+
+/* Make it responsive */
+@media (max-width: 768px) {
+    .rcb-chat-container {
+        width: 95vw !important;
+        height: 80vh !important;
+    }
+}

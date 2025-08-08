@@ -1,0 +1,108 @@
+/* Red & Golden Wells Fargo Chatbot - Enhanced Scrollable Input */
+.rcb-chat-input-area textarea {
+    min-height: 22px !important;
+    max-height: 110px !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    resize: none !important;
+    scrollbar-width: thin !important;
+    scrollbar-color: #D71920 #fff9e6 !important;
+}
+
+/* Golden scrollbar styling */
+.rcb-chat-input-area textarea::-webkit-scrollbar {
+    width: 8px;
+}
+
+.rcb-chat-input-area textarea::-webkit-scrollbar-track {
+    background: linear-gradient(135deg, #fff9e6 0%, #f5f5dc 100%);
+    border-radius: 8px;
+}
+
+.rcb-chat-input-area textarea::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #D71920 0%, #B71C1C 100%);
+    border-radius: 8px;
+    border: 1px solid #FFD700;
+}
+
+.rcb-chat-input-area textarea::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #B71C1C 0%, #8B0000 100%);
+}
+
+/* Input container styling */
+.rcb-chat-input-area {
+    display: flex !important;
+    align-items: flex-end !important;
+    gap: 12px !important;
+    padding: 16px !important;
+    background: #fff9e6 !important;
+}
+
+/* Golden placeholder styling */
+.rcb-chat-input-area textarea::placeholder {
+    color: rgba(139, 0, 0, 0.6) !important;
+    font-style: italic;
+}
+
+/* Hide footer */
+.rcb-chat-footer {
+    display: none !important;
+}
+
+/* Fixed chat button positioning */
+.rcb-chat-button {
+    position: fixed !important;
+    bottom: 20px !important;
+    right: 20px !important;
+    z-index: 1000 !important;
+    max-width: 60px !important;
+    max-height: 60px !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .rcb-chat-button {
+        bottom: 15px !important;
+        right: 15px !important;
+        width: 56px !important;
+        height: 56px !important;
+    }
+}
+
+/*.rcb-chat-button img,*/
+.rcb-chat-button svg {
+    width: 40px !important;
+    height: 40px !important;
+    display: block !important;
+    margin: auto !important;
+    /* Gold tint for SVGs that use 'currentColor' */
+    color: #FFD700 !important;
+    fill: #FFD700 !important;
+}
+
+/*!* On hover, SVG turns white for clear feedback *!*/
+/*.rcb-chat-button:hover img,*/
+/*.rcb-chat-button:hover svg {*/
+/*    color: #fff !important;*/
+/*    fill: #fff !important;*/
+/*    transform: scale(1.08);*/
+/*    transition: all 0.17s;*/
+/*}*/
+
+
+.rcb-chat-button {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    min-width: unset !important;
+    min-height: unset !important;
+    max-width: unset !important;
+    max-height: unset !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
